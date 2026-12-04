@@ -89,14 +89,7 @@
             <assignToReference>Quick_Text_Context_Ids</assignToReference>
             <operator>Add</operator>
             <value>
-                <elementReference>Get_Case.Id</elementReference>
-            </value>
-        </assignmentItems>
-        <assignmentItems>
-            <assignToReference>Quick_Text_Context_Ids</assignToReference>
-            <operator>Add</operator>
-            <value>
-                <elementReference>Get_Case.AccountId</elementReference>
+                <elementReference>Get_Case.Account.CRM_Person__r.Id</elementReference>
             </value>
         </assignmentItems>
         <connector>
@@ -598,7 +591,7 @@
             <name>Yes</name>
             <conditionLogic>and</conditionLogic>
             <conditions>
-                <leftValueReference>journalConversation</leftValueReference>
+                <leftValueReference>Button_Container_Log_Screen.journalConversation</leftValueReference>
                 <operator>EqualTo</operator>
                 <rightValue>
                     <booleanValue>true</booleanValue>
@@ -1630,16 +1623,6 @@ Servicetjenesten Nav hjelpemidler og tilrettelegging</text>
         <isCollection>false</isCollection>
         <isInput>false</isInput>
         <isOutput>true</isOutput>
-        <value>
-            <booleanValue>false</booleanValue>
-        </value>
-    </variables>
-    <variables>
-        <name>journalConversation</name>
-        <dataType>Boolean</dataType>
-        <isCollection>false</isCollection>
-        <isInput>false</isInput>
-        <isOutput>false</isOutput>
         <value>
             <booleanValue>false</booleanValue>
         </value>
