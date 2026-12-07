@@ -37,7 +37,7 @@ sf package install --package 04tQC000001UvwLYAS --no-prompt --installation-key $
 sf package install --package 04tQC000000ieEfYAI --no-prompt --installation-key $3 --wait 30 --publish-wait 30
 
 # Installerer crm-henvendelse ver. 0.207 
-sf package install --package 04tQC000001TjKXYA0 --no-prompt --installation-key $3 --wait 30 --publish-wait 30
+sf package install --package 04tQB000002peDZYAY --no-prompt --installation-key $3 --wait 30 --publish-wait 30
 
 # Installerer crm-shared-timeline ver. 1.29
 sf package install --package 04tKB000000Y8znYAC --no-prompt --installation-key $3 --wait 30 --publish-wait 30
