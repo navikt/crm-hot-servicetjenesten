@@ -89,7 +89,7 @@
             <assignToReference>Quick_Text_Context_Ids</assignToReference>
             <operator>Add</operator>
             <value>
-                <elementReference>Get_Case.Account.CRM_Person__r.Id</elementReference>
+                <elementReference>Get_Case_Verify.Account.CRM_Person__c</elementReference>
             </value>
         </assignmentItems>
         <connector>
